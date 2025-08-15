@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle Financeiro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Controle Financeiro</h1>
+
+        <div class="balance-area">
+            <h2>Saldo Atual</h2>
+            <p id="current-balance">R$ 0,00</p>
+        </div>
+
+        <div class="input-area">
+            <h2>Nova Transação</h2>
+            <div class="form-group">
+                <label for="description-input">Descrição:</label>
+                <input type="text" id="description-input" placeholder="Ex: Salário, Aluguel">
+            </div>
+            <div class="form-group">
+                <label for="amount-input">Valor:</label>
+                <input type="number" id="amount-input" placeholder="Ex: 1000.00">
+            </div>
+            <div class="form-group">
+                <label for="type-select">Tipo:</label>
+                <select id="type-select">
+                    <option value="income">Receita</option>
+                    <option value="expense">Despesa</option>
+                </select>
+            </div>
+            <button id="add-transaction-button">Adicionar Transação</button>
+        </div>
+
+        <div class="history-area">
+            <h2>Histórico</h2>
+            <ul id="transactions-list"></ul>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
